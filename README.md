@@ -16,7 +16,7 @@ I build simulations, tools for working with AI agents, and software that connect
 
 ### What happens outside the editor?
 
-- **[Dobot Kit](https://github.com/art9762/dobot-kit)** · Read a robot arm’s position and control a DOBOT Magician over USB from Python. [Read the guide ↗](https://art9762.github.io/dobot-kit/guide.html)
+- **[Dobot Kit](https://github.com/art9762/dobot-kit)** · Read a robot arm’s position and control a DOBOT Magician over USB from Python. [Try the example ↗](https://github.com/art9762/dobot-kit#read-the-current-position)
 - **[SlopShield](https://github.com/art9762/SlopShield)** · Check dependency names against PyPI metadata before installing them, locally or in CI.
 
 ---
