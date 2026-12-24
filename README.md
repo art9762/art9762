@@ -1,6 +1,6 @@
 ![art9762 — Software, simulations and robotics](./profile-header.svg)
 
-[Проекты на русском →](https://github.com/art9762/art9762/blob/main/PROJECTS.ru.md)
+[Browse the project guide →](https://github.com/art9762/art9762/blob/main/PROJECTS.md)
 
 I build simulations, tools for working with AI agents, and software that connects to physical devices. Three questions run through my projects.
 
